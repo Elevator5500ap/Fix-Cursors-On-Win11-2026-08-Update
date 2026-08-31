@@ -118,7 +118,7 @@ To apply automatically upon login:
 
 该exe程序不会修改注册表，不会下载文件，也不需要管理员权限。
 
-## Execus Behavior
+## Execution Behavior
 
 The execution file performs only the following actions:
 
@@ -130,12 +130,6 @@ The execution file performs only the following actions:
 
 The execution file does not modify the registry, download files, or require administrator privileges. ## Restoration Methods
 
-You can restore the settings using any of the following methods:
-
-- Open `main.cpl`, then re-select and apply the default Windows cursor scheme.
-- Log out of the current account and log back in.
-- Select a different cursor scheme and then run the executable again.
-
 ## 恢复方法
 
 可以使用任意一种方式恢复：
@@ -143,6 +137,13 @@ You can restore the settings using any of the following methods:
 - 打开 `main.cpl`，重新选择并应用 Windows 默认方案。
 - 注销当前账户后重新登录。
 - 选择其他光标方案后再次运行exe程序。
+
+## Restoration Ways
+You can restore the settings using any of the following methods:
+
+- Open `main.cpl`, then re-select and apply the default Windows cursor scheme.
+- Log out of the current account and log back in.
+- Select a different cursor scheme and then run the executable again.
 
 ## 已知限制
 
